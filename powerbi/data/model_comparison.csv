@@ -1,0 +1,5 @@
+Method,truePositives,falsePositives,falseNegatives,trueNegatives,flaggedCount,flaggedRate,accuracy,precision,recall,f1,specificity,falsePositiveRate,balancedAccuracy,confusionMatrix,rocAuc,averagePrecision
+Class-weighted Logistic Regression,78,226,17,56425,304,0.535721,0.995718,0.256579,0.821053,0.390977,0.996011,0.003989,0.908532,"{'tn': 56425, 'fp': 226, 'fn': 17, 'tp': 78}",0.963346,0.702038
+Isolation Forest,39,242,56,56409,281,0.495189,0.994749,0.13879,0.410526,0.207447,0.995728,0.004272,0.703127,"{'tn': 56409, 'fp': 242, 'fn': 56, 'tp': 39}",0.930856,0.108036
+Transparent Statistical Rules,74,865,21,55786,939,1.654742,0.984387,0.078807,0.778947,0.143133,0.984731,0.015269,0.881839,"{'tn': 55786, 'fp': 865, 'fn': 21, 'tp': 74}",0.863271,0.427186
+Balanced Logistic Baseline,83,1389,12,55262,1472,2.594015,0.975311,0.056386,0.873684,0.105935,0.975481,0.024519,0.924583,"{'tn': 55262, 'fp': 1389, 'fn': 12, 'tp': 83}",0.965655,0.671924

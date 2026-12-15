@@ -1,0 +1,20 @@
+{
+  "name": "TRACE Fraud Intelligence",
+  "dataColors": ["#00a6a6", "#d94b59", "#163d5c", "#d69e2e", "#486581", "#63b3a5", "#9b5de5", "#9fb3c8"],
+  "background": "#F3F6FA",
+  "foreground": "#172B4D",
+  "tableAccent": "#00A6A6",
+  "good": "#137A52",
+  "neutral": "#D69E2E",
+  "bad": "#D94B59",
+  "maximum": "#D94B59",
+  "center": "#F3F6FA",
+  "minimum": "#163D5C",
+  "null": "#BCCCDC",
+  "textClasses": {
+    "title": { "fontSize": 20, "fontFace": "Segoe UI Semibold", "color": "#172B4D" },
+    "header": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#334E68" },
+    "label": { "fontSize": 10, "fontFace": "Segoe UI", "color": "#627D98" },
+    "callout": { "fontSize": 28, "fontFace": "Segoe UI Semibold", "color": "#0B1F33" }
+  }
+}
