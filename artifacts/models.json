@@ -1,0 +1,287 @@
+{
+  "champion": "logistic_regression",
+  "dataset": {
+    "rowsAfterCleaning": 283726,
+    "features": [
+      "Time",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6",
+      "V7",
+      "V8",
+      "V9",
+      "V10",
+      "V11",
+      "V12",
+      "V13",
+      "V14",
+      "V15",
+      "V16",
+      "V17",
+      "V18",
+      "V19",
+      "V20",
+      "V21",
+      "V22",
+      "V23",
+      "V24",
+      "V25",
+      "V26",
+      "V27",
+      "V28",
+      "Amount"
+    ],
+    "target": "Class",
+    "source": "https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud"
+  },
+  "split": {
+    "strategy": "Stratified random split; fixed seed 42",
+    "developmentFitRows": 170235,
+    "validationRows": 56745,
+    "testRows": 56746,
+    "developmentFitFraud": 284,
+    "validationFraud": 94,
+    "testFraud": 95,
+    "note": "All model comparisons use the same held-out test records. Transformations and thresholds are fitted/selected without test labels."
+  },
+  "methods": {
+    "logistic_regression": {
+      "id": "logistic_regression",
+      "name": "Class-weighted Logistic Regression",
+      "shortName": "Logistic (tuned)",
+      "family": "Supervised linear classifier",
+      "probabilityOutput": true,
+      "description": "Five-fold class-weighted logistic ensemble with standardized Time, Amount, and V1–V28. Weight and threshold were selected on development data only; test probabilities are the mean of fold-model probabilities.",
+      "metrics": {
+        "truePositives": 78,
+        "falsePositives": 226,
+        "falseNegatives": 17,
+        "trueNegatives": 56425,
+        "flaggedCount": 304,
+        "flaggedRate": 0.535721,
+        "accuracy": 0.995718,
+        "precision": 0.256579,
+        "recall": 0.821053,
+        "f1": 0.390977,
+        "specificity": 0.996011,
+        "falsePositiveRate": 0.003989,
+        "balancedAccuracy": 0.908532,
+        "confusionMatrix": {
+          "tn": 56425,
+          "fp": 226,
+          "fn": 17,
+          "tp": 78
+        },
+        "rocAuc": 0.963346,
+        "averagePrecision": 0.702038
+      },
+      "parameters": {
+        "classWeight": 5,
+        "threshold": 0.031122,
+        "solver": "lbfgs",
+        "maxIterations": 1500,
+        "ensembleMembers": 5,
+        "probabilityAggregation": "Arithmetic mean of five fold-model probabilities"
+      }
+    },
+    "isolation_forest": {
+      "id": "isolation_forest",
+      "name": "Isolation Forest",
+      "shortName": "Isolation Forest",
+      "family": "Unsupervised anomaly detection",
+      "probabilityOutput": false,
+      "description": "Ensemble isolation of unusual multivariate patterns. Higher anomaly scores indicate more unusual records; scores are not probabilities.",
+      "metrics": {
+        "truePositives": 39,
+        "falsePositives": 242,
+        "falseNegatives": 56,
+        "trueNegatives": 56409,
+        "flaggedCount": 281,
+        "flaggedRate": 0.495189,
+        "accuracy": 0.994749,
+        "precision": 0.13879,
+        "recall": 0.410526,
+        "f1": 0.207447,
+        "specificity": 0.995728,
+        "falsePositiveRate": 0.004272,
+        "balancedAccuracy": 0.703127,
+        "confusionMatrix": {
+          "tn": 56409,
+          "fp": 242,
+          "fn": 56,
+          "tp": 39
+        },
+        "rocAuc": 0.930856,
+        "averagePrecision": 0.108036
+      },
+      "parameters": {
+        "trees": 220,
+        "contamination": 0.005,
+        "randomState": 42
+      }
+    },
+    "rule_based": {
+      "id": "rule_based",
+      "name": "Transparent Statistical Rules",
+      "shortName": "Statistical rules",
+      "family": "Rule-based statistical anomaly detection",
+      "probabilityOutput": false,
+      "description": "Flag Amount above the development legitimate 99.5% quantile or at least 1 of six features beyond a robust |z| > 6 boundary.",
+      "metrics": {
+        "truePositives": 74,
+        "falsePositives": 865,
+        "falseNegatives": 21,
+        "trueNegatives": 55786,
+        "flaggedCount": 939,
+        "flaggedRate": 1.654742,
+        "accuracy": 0.984387,
+        "precision": 0.078807,
+        "recall": 0.778947,
+        "f1": 0.143133,
+        "specificity": 0.984731,
+        "falsePositiveRate": 0.015269,
+        "balancedAccuracy": 0.881839,
+        "confusionMatrix": {
+          "tn": 55786,
+          "fp": 865,
+          "fn": 21,
+          "tp": 74
+        },
+        "rocAuc": 0.863271,
+        "averagePrecision": 0.427186
+      },
+      "parameters": {
+        "amountThreshold": 1452.0,
+        "amountQuantile": 0.995,
+        "minimumExtremeFeatures": 1,
+        "robustZBoundary": 6,
+        "features": [
+          "V17",
+          "V14",
+          "V12",
+          "V10",
+          "V16",
+          "V3"
+        ],
+        "selectionPolicy": "Validation: maximize precision among transparent rules with recall >= 85%."
+      }
+    },
+    "logistic_baseline": {
+      "id": "logistic_baseline",
+      "name": "Balanced Logistic Baseline",
+      "shortName": "Logistic baseline",
+      "family": "Baseline supervised classifier",
+      "probabilityOutput": true,
+      "description": "Class-balanced logistic regression with the conventional 0.50 probability threshold; used as the false-positive reduction comparator.",
+      "metrics": {
+        "truePositives": 83,
+        "falsePositives": 1389,
+        "falseNegatives": 12,
+        "trueNegatives": 55262,
+        "flaggedCount": 1472,
+        "flaggedRate": 2.594015,
+        "accuracy": 0.975311,
+        "precision": 0.056386,
+        "recall": 0.873684,
+        "f1": 0.105935,
+        "specificity": 0.975481,
+        "falsePositiveRate": 0.024519,
+        "balancedAccuracy": 0.924583,
+        "confusionMatrix": {
+          "tn": 55262,
+          "fp": 1389,
+          "fn": 12,
+          "tp": 83
+        },
+        "rocAuc": 0.965655,
+        "averagePrecision": 0.671924
+      },
+      "parameters": {
+        "classWeight": "balanced",
+        "threshold": 0.5
+      }
+    }
+  },
+  "selection": {
+    "logisticCandidates": [
+      {
+        "classWeight": 5,
+        "validationAveragePrecision": 0.805653,
+        "iterations": 18
+      },
+      {
+        "classWeight": 10,
+        "validationAveragePrecision": 0.804174,
+        "iterations": 18
+      },
+      {
+        "classWeight": 20,
+        "validationAveragePrecision": 0.803652,
+        "iterations": 21
+      },
+      {
+        "classWeight": 30,
+        "validationAveragePrecision": 0.802786,
+        "iterations": 21
+      },
+      {
+        "classWeight": "balanced",
+        "validationAveragePrecision": 0.787617,
+        "iterations": 37
+      }
+    ],
+    "selectedClassWeight": 5,
+    "thresholdSelection": {
+      "policy": "Five-fold out-of-fold development predictions: maximize precision subject to recall >= 87%. This includes a safety margin above the 85% acceptance floor.",
+      "threshold": 0.031121827411167514,
+      "precision": 0.267045,
+      "recall": 0.87037,
+      "f1": 0.408696,
+      "fp": 903,
+      "outOfFoldAveragePrecision": 0.760197,
+      "folds": [
+        {
+          "fold": 1,
+          "fitRows": 181584,
+          "validationRows": 45396,
+          "validationFraud": 75
+        },
+        {
+          "fold": 2,
+          "fitRows": 181584,
+          "validationRows": 45396,
+          "validationFraud": 75
+        },
+        {
+          "fold": 3,
+          "fitRows": 181584,
+          "validationRows": 45396,
+          "validationFraud": 76
+        },
+        {
+          "fold": 4,
+          "fitRows": 181584,
+          "validationRows": 45396,
+          "validationFraud": 76
+        },
+        {
+          "fold": 5,
+          "fitRows": 181584,
+          "validationRows": 45396,
+          "validationFraud": 76
+        }
+      ]
+    },
+    "ruleSelectionPolicy": "Validation: maximize precision among transparent rules with recall >= 85%.",
+    "leakageControl": "Scalers were fitted on development records only. Candidate weights used a validation split and operating thresholds used five-fold out-of-fold development predictions. Test labels were reserved for final evaluation."
+  },
+  "limitations": [
+    "A model prediction is not proof of fraud. It is a prioritization signal requiring review.",
+    "Performance is measured on historical labelled data and does not guarantee future performance.",
+    "The Isolation Forest anomaly score and rule score are not calibrated probabilities.",
+    "The academic model must not be used as the sole basis for declining a real transaction."
+  ]
+}

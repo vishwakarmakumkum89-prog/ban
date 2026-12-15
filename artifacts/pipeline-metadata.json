@@ -1,0 +1,39 @@
+{
+  "project": "TRACE – Fraud Intelligence Platform",
+  "tagline": "SEE THE PATTERN. STOP THE FRAUD.",
+  "generatedAt": "2026-12-15T17:23:07.613453+00:00",
+  "pipelineVersion": "1.0.0",
+  "seed": 42,
+  "runtimeSeconds": 92.54,
+  "environment": {
+    "python": "3.11.2",
+    "pandas": "3.1.2",
+    "numpy": "2.4.6",
+    "scikitLearn": "1.9.1"
+  },
+  "input": {
+    "path": "data/raw/creditcard.csv",
+    "sha256": "76274b691b16a6c49d3f159c883398e03ccd6d1ee12d9d8ee38f4b4b98551a89",
+    "rows": 284807,
+    "columns": 31
+  },
+  "outputs": [
+    "data-quality.json",
+    "analytics.json",
+    "models.json",
+    "evaluation.json",
+    "transactions.json",
+    "insights.json",
+    "correlation_matrix.csv"
+  ],
+  "workflow": [
+    "Dataset",
+    "Cleaning",
+    "EDA",
+    "Feature Processing",
+    "Model Training",
+    "Fraud Detection",
+    "Evaluation",
+    "Dashboard"
+  ]
+}

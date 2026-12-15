@@ -1,0 +1,96 @@
+{
+  "generatedFrom": "Actual cleaned dataset and held-out model evaluation",
+  "patterns": [
+    {
+      "title": "Strongest linear association",
+      "finding": "V17 has the largest absolute Pearson correlation with Class (r = -0.3135); values tend to be lower in fraud.",
+      "evidence": "Fraud median -5.1576; legitimate median -0.0651."
+    },
+    {
+      "title": "Amount distribution",
+      "finding": "Median Amount is 9.82 for fraud versus 22.00 for legitimate transactions.",
+      "evidence": "Distributions overlap substantially; Amount alone is not a reliable fraud rule."
+    },
+    {
+      "title": "Class imbalance",
+      "finding": "Only 473 of 283,726 cleaned transactions are labelled fraud (0.1667%).",
+      "evidence": "There are 598.8 legitimate transactions for every fraudulent one."
+    },
+    {
+      "title": "Elapsed Time limitation",
+      "finding": "Time is elapsed seconds from the first transaction.",
+      "evidence": "No midnight, hour-of-day, weekday, geographic, or merchant claim is made."
+    }
+  ],
+  "modelFindings": [
+    "Tuned logistic regression detected 78 of 95 held-out fraud cases (recall 82.105%).",
+    "It produced 226 false positives and 17 false negatives on the same 56,746 test records.",
+    "False positives changed by 83.73% versus the balanced logistic baseline under the required recall constraint.",
+    "Isolation Forest flagged 281 records and achieved recall 41.053%; its anomaly score is not a probability.",
+    "The selected rule uses Amount > 1452.00 or >= 1 extreme features among V17, V14, V12, V10, V16, V3."
+  ],
+  "businessInsights": [
+    "Review queues should prioritize high-probability cases while tracking missed fraud separately from investigator workload.",
+    "Precision and recall must be read together under extreme imbalance; accuracy alone is not evidence of useful detection.",
+    "Rules are interpretable baselines, not bank-approved policies. Thresholds require local validation and governance before any operational use.",
+    "PCA feature findings support model analysis but do not reveal customer identity, merchant type, or transaction location."
+  ],
+  "highRiskCharacteristics": [
+    {
+      "feature": "V17",
+      "direction": "Lower in fraud",
+      "correlation": -0.313498,
+      "fraudMedian": -5.157596,
+      "legitimateMedian": -0.065096
+    },
+    {
+      "feature": "V14",
+      "direction": "Lower in fraud",
+      "correlation": -0.293375,
+      "fraudMedian": -6.59055,
+      "legitimateMedian": 0.051486
+    },
+    {
+      "feature": "V12",
+      "direction": "Lower in fraud",
+      "correlation": -0.250711,
+      "fraudMedian": -5.437354,
+      "legitimateMedian": 0.140573
+    },
+    {
+      "feature": "V10",
+      "direction": "Lower in fraud",
+      "correlation": -0.206971,
+      "fraudMedian": -4.466284,
+      "legitimateMedian": -0.09212
+    },
+    {
+      "feature": "V16",
+      "direction": "Lower in fraud",
+      "correlation": -0.187186,
+      "fraudMedian": -3.302899,
+      "legitimateMedian": 0.0681
+    },
+    {
+      "feature": "V3",
+      "direction": "Lower in fraud",
+      "correlation": -0.182322,
+      "fraudMedian": -4.875397,
+      "legitimateMedian": 0.182247
+    },
+    {
+      "feature": "V7",
+      "direction": "Lower in fraud",
+      "correlation": -0.172347,
+      "fraudMedian": -2.902079,
+      "legitimateMedian": 0.041664
+    },
+    {
+      "feature": "V11",
+      "direction": "Higher in fraud",
+      "correlation": 0.149067,
+      "fraudMedian": 3.525726,
+      "legitimateMedian": -0.034446
+    }
+  ]
+}

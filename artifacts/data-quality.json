@@ -1,0 +1,233 @@
+{
+  "source": {
+    "name": "European Credit Card Fraud Detection Dataset",
+    "publisher": "ULB Machine Learning Group",
+    "kaggleUrl": "https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud",
+    "downloadMirror": "https://storage.googleapis.com/download.tensorflow.org/data/creditcard.csv",
+    "sha256": "76274b691b16a6c49d3f159c883398e03ccd6d1ee12d9d8ee38f4b4b98551a89",
+    "groundTruth": "Original Class column (0 = legitimate, 1 = fraud)",
+    "accessedAt": "2026-12-15T17:22:03.918276+00:00"
+  },
+  "originalRows": 284807,
+  "originalFraudulentTransactions": 492,
+  "originalLegitimateTransactions": 284315,
+  "fraudRowsRemovedAsExactDuplicates": 19,
+  "processedRows": 283726,
+  "originalColumns": 31,
+  "processedColumns": 30,
+  "missingValues": 0,
+  "missingByColumn": {},
+  "duplicateRows": 1081,
+  "invalidRecords": 0,
+  "fraudulentTransactions": 473,
+  "legitimateTransactions": 283253,
+  "fraudPercentage": 0.16671,
+  "legitimateToFraudRatio": 598.843552,
+  "cleaningOperations": [
+    "Validated all 30 source fields plus the binary Class target.",
+    "Preserved the original zero-based CSV row index as SourceIndex before any row removal.",
+    "Removed 1,081 exact duplicate rows across all 31 analytical columns (first occurrence retained).",
+    "Removed 0 objectively invalid rows (negative Time/Amount, non-binary Class, missing or non-finite values).",
+    "Retained statistical outliers and high Amount values; they are not errors by default.",
+    "Did not remove records merely because Amount or any other individual field matched.",
+    "Exported the cleaned data with SourceIndex to data/processed/creditcard_cleaned.csv.gz."
+  ],
+  "checks": [
+    {
+      "check": "Expected 31-field source schema",
+      "status": "pass",
+      "detail": "30 predictors + Class target validated."
+    },
+    {
+      "check": "Unexpected source columns",
+      "status": "pass",
+      "detail": "None"
+    },
+    {
+      "check": "Missing values",
+      "status": "pass",
+      "detail": "0 missing cells"
+    },
+    {
+      "check": "Exact duplicate policy",
+      "status": "pass",
+      "detail": "1,081 rows removed and documented"
+    },
+    {
+      "check": "Invalid value validation",
+      "status": "pass",
+      "detail": "0 invalid rows"
+    },
+    {
+      "check": "Class balance",
+      "status": "review",
+      "detail": "Fraud prevalence 0.1667%"
+    }
+  ],
+  "limitations": [
+    "V1–V28 are anonymized PCA components; their original banking meaning is unavailable.",
+    "Time is elapsed seconds from the first transaction, not a real timestamp. Midnight, hour-of-day, and weekday claims are invalid.",
+    "The dataset contains no customer, card, merchant, category, city, country, or genuine geolocation fields.",
+    "References such as TXN-00001234 are synthetic row references only, not bank transaction identifiers.",
+    "The data covers two days of European cardholder transactions from September 2013 and may not represent current banking behavior.",
+    "The analysis is academic and is not a live banking integration or an approved bank fraud policy.",
+    "Statistical outliers are retained. Amount alone does not establish fraud."
+  ],
+  "columns": [
+    {
+      "name": "Time",
+      "type": "numeric",
+      "description": "Elapsed seconds from the first transaction; not wall-clock time."
+    },
+    {
+      "name": "V1",
+      "type": "numeric",
+      "description": "Anonymized PCA feature supplied by the dataset publisher."
+    },
+    {
+      "name": "V2",
+      "type": "numeric",
+      "description": "Anonymized PCA feature supplied by the dataset publisher."
+    },
+    {
+      "name": "V3",
+      "type": "numeric",
+      "description": "Anonymized PCA feature supplied by the dataset publisher."
+    },
+    {
+      "name": "V4",
+      "type": "numeric",
+      "description": "Anonymized PCA feature supplied by the dataset publisher."
+    },
+    {
+      "name": "V5",
+      "type": "numeric",
+      "description": "Anonymized PCA feature supplied by the dataset publisher."
+    },
+    {
+      "name": "V6",
+      "type": "numeric",
+      "description": "Anonymized PCA feature supplied by the dataset publisher."
+    },
+    {
+      "name": "V7",
+      "type": "numeric",
+      "description": "Anonymized PCA feature supplied by the dataset publisher."
+    },
+    {
+      "name": "V8",
+      "type": "numeric",
+      "description": "Anonymized PCA feature supplied by the dataset publisher."
+    },
+    {
+      "name": "V9",
+      "type": "numeric",
+      "description": "Anonymized PCA feature supplied by the dataset publisher."
+    },
+    {
+      "name": "V10",
+      "type": "numeric",
+      "description": "Anonymized PCA feature supplied by the dataset publisher."
+    },
+    {
+      "name": "V11",
+      "type": "numeric",
+      "description": "Anonymized PCA feature supplied by the dataset publisher."
+    },
+    {
+      "name": "V12",
+      "type": "numeric",
+      "description": "Anonymized PCA feature supplied by the dataset publisher."
+    },
+    {
+      "name": "V13",
+      "type": "numeric",
+      "description": "Anonymized PCA feature supplied by the dataset publisher."
+    },
+    {
+      "name": "V14",
+      "type": "numeric",
+      "description": "Anonymized PCA feature supplied by the dataset publisher."
+    },
+    {
+      "name": "V15",
+      "type": "numeric",
+      "description": "Anonymized PCA feature supplied by the dataset publisher."
+    },
+    {
+      "name": "V16",
+      "type": "numeric",
+      "description": "Anonymized PCA feature supplied by the dataset publisher."
+    },
+    {
+      "name": "V17",
+      "type": "numeric",
+      "description": "Anonymized PCA feature supplied by the dataset publisher."
+    },
+    {
+      "name": "V18",
+      "type": "numeric",
+      "description": "Anonymized PCA feature supplied by the dataset publisher."
+    },
+    {
+      "name": "V19",
+      "type": "numeric",
+      "description": "Anonymized PCA feature supplied by the dataset publisher."
+    },
+    {
+      "name": "V20",
+      "type": "numeric",
+      "description": "Anonymized PCA feature supplied by the dataset publisher."
+    },
+    {
+      "name": "V21",
+      "type": "numeric",
+      "description": "Anonymized PCA feature supplied by the dataset publisher."
+    },
+    {
+      "name": "V22",
+      "type": "numeric",
+      "description": "Anonymized PCA feature supplied by the dataset publisher."
+    },
+    {
+      "name": "V23",
+      "type": "numeric",
+      "description": "Anonymized PCA feature supplied by the dataset publisher."
+    },
+    {
+      "name": "V24",
+      "type": "numeric",
+      "description": "Anonymized PCA feature supplied by the dataset publisher."
+    },
+    {
+      "name": "V25",
+      "type": "numeric",
+      "description": "Anonymized PCA feature supplied by the dataset publisher."
+    },
+    {
+      "name": "V26",
+      "type": "numeric",
+      "description": "Anonymized PCA feature supplied by the dataset publisher."
+    },
+    {
+      "name": "V27",
+      "type": "numeric",
+      "description": "Anonymized PCA feature supplied by the dataset publisher."
+    },
+    {
+      "name": "V28",
+      "type": "numeric",
+      "description": "Anonymized PCA feature supplied by the dataset publisher."
+    },
+    {
+      "name": "Amount",
+      "type": "numeric",
+      "description": "Transaction amount in the dataset's original currency units."
+    },
+    {
+      "name": "Class",
+      "type": "binary",
+      "description": "Ground truth: 0 legitimate, 1 fraudulent."
+    }
+  ]
+}

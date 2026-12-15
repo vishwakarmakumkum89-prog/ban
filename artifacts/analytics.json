@@ -1,0 +1,1578 @@
+{
+  "classDistribution": [
+    {
+      "label": "Legitimate",
+      "class": 0,
+      "count": 283253,
+      "percentage": 99.83329
+    },
+    {
+      "label": "Fraudulent",
+      "class": 1,
+      "count": 473,
+      "percentage": 0.16671
+    }
+  ],
+  "amountStatistics": {
+    "all": {
+      "count": 283726,
+      "mean": 88.472687,
+      "std": 250.399437,
+      "min": 0.0,
+      "q25": 5.6,
+      "median": 22.0,
+      "q75": 77.51,
+      "q95": 365.3375,
+      "q99": 1018.965,
+      "max": 25691.16
+    },
+    "legitimate": {
+      "count": 283253,
+      "mean": 88.413575,
+      "std": 250.379023,
+      "min": 0.0,
+      "q25": 5.67,
+      "median": 22.0,
+      "q75": 77.46,
+      "q95": 365.0,
+      "q99": 1018.0576,
+      "max": 25691.16
+    },
+    "fraud": {
+      "count": 473,
+      "mean": 123.87186,
+      "std": 260.211041,
+      "min": 0.0,
+      "q25": 1.0,
+      "median": 9.82,
+      "q75": 105.89,
+      "q95": 655.82,
+      "q99": 1364.1368,
+      "max": 2125.87
+    }
+  },
+  "amountBands": [
+    {
+      "band": "0–10",
+      "transactions": 99821,
+      "legitimate": 99583,
+      "fraud": 238,
+      "fraudRate": 0.238427,
+      "meanAmount": 3.888416
+    },
+    {
+      "band": "10–25",
+      "transactions": 49819,
+      "legitimate": 49792,
+      "fraud": 27,
+      "fraudRate": 0.054196,
+      "meanAmount": 16.788393
+    },
+    {
+      "band": "25–50",
+      "transactions": 40508,
+      "legitimate": 40480,
+      "fraud": 28,
+      "fraudRate": 0.069122,
+      "meanAmount": 37.260703
+    },
+    {
+      "band": "50–100",
+      "transactions": 37179,
+      "legitimate": 37124,
+      "fraud": 55,
+      "fraudRate": 0.147933,
+      "meanAmount": 73.307195
+    },
+    {
+      "band": "100–250",
+      "transactions": 33828,
+      "legitimate": 33774,
+      "fraud": 54,
+      "fraudRate": 0.159631,
+      "meanAmount": 158.153972
+    },
+    {
+      "band": "250–500",
+      "transactions": 13462,
+      "legitimate": 13425,
+      "fraud": 37,
+      "fraudRate": 0.274848,
+      "meanAmount": 349.418405
+    },
+    {
+      "band": "500–1K",
+      "transactions": 6174,
+      "legitimate": 6149,
+      "fraud": 25,
+      "fraudRate": 0.404924,
+      "meanAmount": 693.405269
+    },
+    {
+      "band": "1K–2.5K",
+      "transactions": 2495,
+      "legitimate": 2486,
+      "fraud": 9,
+      "fraudRate": 0.360721,
+      "meanAmount": 1444.403659
+    },
+    {
+      "band": "2.5K–5K",
+      "transactions": 385,
+      "legitimate": 385,
+      "fraud": 0,
+      "fraudRate": 0.0,
+      "meanAmount": 3324.091844
+    },
+    {
+      "band": "5K–10K",
+      "transactions": 48,
+      "legitimate": 48,
+      "fraud": 0,
+      "fraudRate": 0.0,
+      "meanAmount": 6521.345625
+    },
+    {
+      "band": "10K+",
+      "transactions": 7,
+      "legitimate": 7,
+      "fraud": 0,
+      "fraudRate": 0.0,
+      "meanAmount": 15865.141429
+    }
+  ],
+  "amountHistogram": [
+    {
+      "bin": 1,
+      "logStart": 0.0,
+      "logEnd": 0.362641,
+      "amountStart": 0.0,
+      "amountEnd": 0.44,
+      "legitimate": 3231,
+      "fraud": 32,
+      "transactions": 3263
+    },
+    {
+      "bin": 2,
+      "logStart": 0.362641,
+      "logEnd": 0.725282,
+      "amountStart": 0.44,
+      "amountEnd": 1.07,
+      "legitimate": 27004,
+      "fraud": 139,
+      "transactions": 27143
+    },
+    {
+      "bin": 3,
+      "logStart": 0.725282,
+      "logEnd": 1.087922,
+      "amountStart": 1.07,
+      "amountEnd": 1.97,
+      "legitimate": 9865,
+      "fraud": 13,
+      "transactions": 9878
+    },
+    {
+      "bin": 4,
+      "logStart": 1.087922,
+      "logEnd": 1.450563,
+      "amountStart": 1.97,
+      "amountEnd": 3.27,
+      "legitimate": 15356,
+      "fraud": 13,
+      "transactions": 15369
+    },
+    {
+      "bin": 5,
+      "logStart": 1.450563,
+      "logEnd": 1.813204,
+      "amountStart": 3.27,
+      "amountEnd": 5.13,
+      "legitimate": 13256,
+      "fraud": 15,
+      "transactions": 13271
+    },
+    {
+      "bin": 6,
+      "logStart": 1.813204,
+      "logEnd": 2.175845,
+      "amountStart": 5.13,
+      "amountEnd": 7.81,
+      "legitimate": 12106,
+      "fraud": 15,
+      "transactions": 12121
+    },
+    {
+      "bin": 7,
+      "logStart": 2.175845,
+      "logEnd": 2.538485,
+      "amountStart": 7.81,
+      "amountEnd": 11.66,
+      "legitimate": 25652,
+      "fraud": 16,
+      "transactions": 25668
+    },
+    {
+      "bin": 8,
+      "logStart": 2.538485,
+      "logEnd": 2.901126,
+      "amountStart": 11.66,
+      "amountEnd": 17.19,
+      "legitimate": 21469,
+      "fraud": 6,
+      "transactions": 21475
+    },
+    {
+      "bin": 9,
+      "logStart": 2.901126,
+      "logEnd": 3.263767,
+      "amountStart": 17.19,
+      "amountEnd": 25.15,
+      "legitimate": 21566,
+      "fraud": 16,
+      "transactions": 21582
+    },
+    {
+      "bin": 10,
+      "logStart": 3.263767,
+      "logEnd": 3.626408,
+      "amountStart": 25.15,
+      "amountEnd": 36.58,
+      "legitimate": 19666,
+      "fraud": 11,
+      "transactions": 19677
+    },
+    {
+      "bin": 11,
+      "logStart": 3.626408,
+      "logEnd": 3.989048,
+      "amountStart": 36.58,
+      "amountEnd": 53.0,
+      "legitimate": 22969,
+      "fraud": 19,
+      "transactions": 22988
+    },
+    {
+      "bin": 12,
+      "logStart": 3.989048,
+      "logEnd": 4.351689,
+      "amountStart": 53.0,
+      "amountEnd": 76.61,
+      "legitimate": 19845,
+      "fraud": 9,
+      "transactions": 19854
+    },
+    {
+      "bin": 13,
+      "logStart": 4.351689,
+      "logEnd": 4.71433,
+      "amountStart": 76.61,
+      "amountEnd": 110.53,
+      "legitimate": 19041,
+      "fraud": 55,
+      "transactions": 19096
+    },
+    {
+      "bin": 14,
+      "logStart": 4.71433,
+      "logEnd": 5.076971,
+      "amountStart": 110.53,
+      "amountEnd": 159.29,
+      "legitimate": 15507,
+      "fraud": 21,
+      "transactions": 15528
+    },
+    {
+      "bin": 15,
+      "logStart": 5.076971,
+      "logEnd": 5.439611,
+      "amountStart": 159.29,
+      "amountEnd": 229.35,
+      "legitimate": 11744,
+      "fraud": 16,
+      "transactions": 11760
+    },
+    {
+      "bin": 16,
+      "logStart": 5.439611,
+      "logEnd": 5.802252,
+      "amountStart": 229.35,
+      "amountEnd": 330.04,
+      "legitimate": 8957,
+      "fraud": 26,
+      "transactions": 8983
+    },
+    {
+      "bin": 17,
+      "logStart": 5.802252,
+      "logEnd": 6.164893,
+      "amountStart": 330.04,
+      "amountEnd": 474.75,
+      "legitimate": 5972,
+      "fraud": 15,
+      "transactions": 5987
+    },
+    {
+      "bin": 18,
+      "logStart": 6.164893,
+      "logEnd": 6.527534,
+      "amountStart": 474.75,
+      "amountEnd": 682.71,
+      "legitimate": 4286,
+      "fraud": 13,
+      "transactions": 4299
+    },
+    {
+      "bin": 19,
+      "logStart": 6.527534,
+      "logEnd": 6.890174,
+      "amountStart": 682.71,
+      "amountEnd": 981.57,
+      "legitimate": 2613,
+      "fraud": 13,
+      "transactions": 2626
+    },
+    {
+      "bin": 20,
+      "logStart": 6.890174,
+      "logEnd": 7.252815,
+      "amountStart": 981.57,
+      "amountEnd": 1411.07,
+      "legitimate": 1645,
+      "fraud": 7,
+      "transactions": 1652
+    },
+    {
+      "bin": 21,
+      "logStart": 7.252815,
+      "logEnd": 7.615456,
+      "amountStart": 1411.07,
+      "amountEnd": 2028.32,
+      "legitimate": 845,
+      "fraud": 2,
+      "transactions": 847
+    },
+    {
+      "bin": 22,
+      "logStart": 7.615456,
+      "logEnd": 7.978097,
+      "amountStart": 2028.32,
+      "amountEnd": 2915.37,
+      "legitimate": 350,
+      "fraud": 1,
+      "transactions": 351
+    },
+    {
+      "bin": 23,
+      "logStart": 7.978097,
+      "logEnd": 8.340737,
+      "amountStart": 2915.37,
+      "amountEnd": 4190.18,
+      "legitimate": 206,
+      "fraud": 0,
+      "transactions": 206
+    },
+    {
+      "bin": 24,
+      "logStart": 8.340737,
+      "logEnd": 8.703378,
+      "amountStart": 4190.18,
+      "amountEnd": 6022.23,
+      "legitimate": 70,
+      "fraud": 0,
+      "transactions": 70
+    },
+    {
+      "bin": 25,
+      "logStart": 8.703378,
+      "logEnd": 9.066019,
+      "amountStart": 6022.23,
+      "amountEnd": 8655.09,
+      "legitimate": 22,
+      "fraud": 0,
+      "transactions": 22
+    },
+    {
+      "bin": 26,
+      "logStart": 9.066019,
+      "logEnd": 9.42866,
+      "amountStart": 8655.09,
+      "amountEnd": 12438.84,
+      "legitimate": 6,
+      "fraud": 0,
+      "transactions": 6
+    },
+    {
+      "bin": 27,
+      "logStart": 9.42866,
+      "logEnd": 9.7913,
+      "amountStart": 12438.84,
+      "amountEnd": 17876.54,
+      "legitimate": 1,
+      "fraud": 0,
+      "transactions": 1
+    },
+    {
+      "bin": 28,
+      "logStart": 9.7913,
+      "logEnd": 10.153941,
+      "amountStart": 17876.54,
+      "amountEnd": 25691.16,
+      "legitimate": 3,
+      "fraud": 0,
+      "transactions": 3
+    }
+  ],
+  "elapsedTime": [
+    {
+      "start": -172.79,
+      "end": 7199.67,
+      "label": "-172–7,199s",
+      "transactions": 6144,
+      "fraud": 4,
+      "legitimate": 6140,
+      "fraudRate": 0.065104
+    },
+    {
+      "start": 7199.67,
+      "end": 14399.33,
+      "label": "7,199–14,399s",
+      "transactions": 3391,
+      "fraud": 34,
+      "legitimate": 3357,
+      "fraudRate": 1.002654
+    },
+    {
+      "start": 14399.33,
+      "end": 21599.0,
+      "label": "14,399–21,599s",
+      "transactions": 2761,
+      "fraud": 17,
+      "legitimate": 2744,
+      "fraudRate": 0.615719
+    },
+    {
+      "start": 21599.0,
+      "end": 28798.67,
+      "label": "21,599–28,798s",
+      "transactions": 5186,
+      "fraud": 26,
+      "legitimate": 5160,
+      "fraudRate": 0.50135
+    },
+    {
+      "start": 28798.67,
+      "end": 35998.33,
+      "label": "28,798–35,998s",
+      "transactions": 12990,
+      "fraud": 20,
+      "legitimate": 12970,
+      "fraudRate": 0.153965
+    },
+    {
+      "start": 35998.33,
+      "end": 43198.0,
+      "label": "35,998–43,198s",
+      "transactions": 16717,
+      "fraud": 45,
+      "legitimate": 16672,
+      "fraudRate": 0.269187
+    },
+    {
+      "start": 43198.0,
+      "end": 50397.67,
+      "label": "43,198–50,397s",
+      "transactions": 15265,
+      "fraud": 18,
+      "legitimate": 15247,
+      "fraudRate": 0.117917
+    },
+    {
+      "start": 50397.67,
+      "end": 57597.33,
+      "label": "50,397–57,597s",
+      "transactions": 15821,
+      "fraud": 27,
+      "legitimate": 15794,
+      "fraudRate": 0.170659
+    },
+    {
+      "start": 57597.33,
+      "end": 64797.0,
+      "label": "57,597–64,797s",
+      "transactions": 15643,
+      "fraud": 26,
+      "legitimate": 15617,
+      "fraudRate": 0.166209
+    },
+    {
+      "start": 64797.0,
+      "end": 71996.67,
+      "label": "64,797–71,996s",
+      "transactions": 16489,
+      "fraud": 17,
+      "legitimate": 16472,
+      "fraudRate": 0.103099
+    },
+    {
+      "start": 71996.67,
+      "end": 79196.33,
+      "label": "71,996–79,196s",
+      "transactions": 18824,
+      "fraud": 22,
+      "legitimate": 18802,
+      "fraudRate": 0.116872
+    },
+    {
+      "start": 79196.33,
+      "end": 86396.0,
+      "label": "79,196–86,396s",
+      "transactions": 15003,
+      "fraud": 16,
+      "legitimate": 14987,
+      "fraudRate": 0.106645
+    },
+    {
+      "start": 86396.0,
+      "end": 93595.67,
+      "label": "86,396–93,595s",
+      "transactions": 5711,
+      "fraud": 12,
+      "legitimate": 5699,
+      "fraudRate": 0.210121
+    },
+    {
+      "start": 93595.67,
+      "end": 100795.33,
+      "label": "93,595–100,795s",
+      "transactions": 3405,
+      "fraud": 31,
+      "legitimate": 3374,
+      "fraudRate": 0.910426
+    },
+    {
+      "start": 100795.33,
+      "end": 107995.0,
+      "label": "100,795–107,995s",
+      "transactions": 2431,
+      "fraud": 17,
+      "legitimate": 2414,
+      "fraudRate": 0.699301
+    },
+    {
+      "start": 107995.0,
+      "end": 115194.67,
+      "label": "107,995–115,194s",
+      "transactions": 6125,
+      "fraud": 6,
+      "legitimate": 6119,
+      "fraudRate": 0.097959
+    },
+    {
+      "start": 115194.67,
+      "end": 122394.33,
+      "label": "115,194–122,394s",
+      "transactions": 13008,
+      "fraud": 5,
+      "legitimate": 13003,
+      "fraudRate": 0.038438
+    },
+    {
+      "start": 122394.33,
+      "end": 129594.0,
+      "label": "122,394–129,594s",
+      "transactions": 16605,
+      "fraud": 16,
+      "legitimate": 16589,
+      "fraudRate": 0.096357
+    },
+    {
+      "start": 129594.0,
+      "end": 136793.67,
+      "label": "129,594–136,793s",
+      "transactions": 15431,
+      "fraud": 16,
+      "legitimate": 15415,
+      "fraudRate": 0.103687
+    },
+    {
+      "start": 136793.67,
+      "end": 143993.33,
+      "label": "136,793–143,993s",
+      "transactions": 17072,
+      "fraud": 22,
+      "legitimate": 17050,
+      "fraudRate": 0.128866
+    },
+    {
+      "start": 143993.33,
+      "end": 151193.0,
+      "label": "143,993–151,193s",
+      "transactions": 16884,
+      "fraud": 24,
+      "legitimate": 16860,
+      "fraudRate": 0.142146
+    },
+    {
+      "start": 151193.0,
+      "end": 158392.67,
+      "label": "151,193–158,392s",
+      "transactions": 16030,
+      "fraud": 30,
+      "legitimate": 16000,
+      "fraudRate": 0.187149
+    },
+    {
+      "start": 158392.67,
+      "end": 165592.33,
+      "label": "158,392–165,592s",
+      "transactions": 15497,
+      "fraud": 12,
+      "legitimate": 15485,
+      "fraudRate": 0.077434
+    },
+    {
+      "start": 165592.33,
+      "end": 172792.0,
+      "label": "165,592–172,792s",
+      "transactions": 11293,
+      "fraud": 10,
+      "legitimate": 11283,
+      "fraudRate": 0.08855
+    }
+  ],
+  "elapsedTimeSummary": {
+    "min": 0.0,
+    "max": 172792.0,
+    "mean": 94811.0776,
+    "median": 84692.5,
+    "note": "Elapsed seconds only. The dataset has no genuine timestamps, so no hour-of-day or midnight analysis is claimed."
+  },
+  "correlationMatrix": {
+    "labels": [
+      "V17",
+      "V14",
+      "V12",
+      "V10",
+      "V16",
+      "V3",
+      "V7",
+      "V11",
+      "V4",
+      "V18",
+      "Time",
+      "Amount",
+      "Class"
+    ],
+    "values": [
+      [
+        1.0,
+        -0.013550833900087012,
+        -0.012856437264530448,
+        -0.007877238876526393,
+        -0.00906294025116446,
+        -0.00815906547744444,
+        -0.008793767370252418,
+        0.00735330443604786,
+        0.003655499037334594,
+        -0.005276652843220592,
+        -0.07381921148674468,
+        0.0077301947344692815,
+        -0.3134982729556793
+      ],
+      [
+        -0.013550833900087012,
+        1.0,
+        -0.010007267733039858,
+        0.00016773905551491236,
+        -0.009073780163101713,
+        -0.0030273734347846964,
+        -0.0038155077116200356,
+        0.007713499202580035,
+        0.0028006571624838144,
+        -0.0044828952675463295,
+        -0.1003160421433674,
+        0.03412161435159622,
+        -0.29337538479004244
+      ],
+      [
+        -0.012856437264530448,
+        -0.010007267733039858,
+        1.0,
+        -0.006941843021571784,
+        -0.007372014340777108,
+        -0.005900173370574256,
+        -0.006153104318386365,
+        0.005568598011092169,
+        0.0033657176049544193,
+        -0.0034636324576663644,
+        0.1255002298234235,
+        -0.009254234854543365,
+        -0.25071117720572017
+      ],
+      [
+        -0.007877238876526393,
+        0.00016773905551491236,
+        -0.006941843021571784,
+        1.0,
+        -0.0037153648767873308,
+        -0.009632285620257912,
+        -0.01361707169961494,
+        0.0008441105944609549,
+        0.002752955770430759,
+        -0.0024500111459483057,
+        0.031068099587314792,
+        -0.1022549197820604,
+        -0.20697123823505903
+      ],
+      [
+        -0.00906294025116446,
+        -0.009073780163101713,
+        -0.007372014340777108,
+        -0.0037153648767873308,
+        1.0,
+        -0.004430372202953216,
+        -0.005944410923274926,
+        0.004750958546111543,
+        0.003346395693971053,
+        -0.005427043024313857,
+        0.011286429103372722,
+        -0.0044881721158604995,
+        -0.18718605284536083
+      ],
+      [
+        -0.00815906547744444,
+        -0.0030273734347846964,
+        -0.005900173370574256,
+        -0.009632285620257912,
+        -0.004430372202953216,
+        1.0,
+        -0.011721387696630715,
+        0.0023390024296688133,
+        0.002828781887235172,
+        -0.0034947438401834543,
+        -0.42205381041134654,
+        -0.21241000931175436,
+        -0.18232224748340453
+      ],
+      [
+        -0.008793767370252418,
+        -0.0038155077116200356,
+        -0.006153104318386365,
+        -0.01361707169961494,
+        -0.005944410923274926,
+        -0.011721387696630715,
+        1.0,
+        0.002454389524744143,
+        0.004656983704556185,
+        -0.00427913627524687,
+        0.08533518087392702,
+        0.4004079784579554,
+        -0.17234653244006812
+      ],
+      [
+        0.00735330443604786,
+        0.007713499202580035,
+        0.005568598011092169,
+        0.0008441105944609549,
+        0.004750958546111543,
+        0.0023390024296688133,
+        0.002454389524744143,
+        1.0,
+        -0.0012228391532746383,
+        0.0020952108165381207,
+        -0.24853595728863123,
+        -1.4745309458457545e-05,
+        0.14906710367009615
+      ],
+      [
+        0.003655499037334594,
+        0.0028006571624838144,
+        0.0033657176049544193,
+        0.002752955770430759,
+        0.003346395693971053,
+        0.002828781887235172,
+        0.004656983704556185,
+        -0.0012228391532746383,
+        1.0,
+        0.0023245465265008375,
+        -0.10584489282621046,
+        0.09951433829114348,
+        0.12932583072677128
+      ],
+      [
+        -0.005276652843220592,
+        -0.0044828952675463295,
+        -0.0034636324576663644,
+        -0.0024500111459483057,
+        -0.005427043024313857,
+        -0.0034947438401834543,
+        -0.00427913627524687,
+        0.0020952108165381207,
+        0.0023245465265008375,
+        1.0,
+        0.09030542537216427,
+        0.0357752370256949,
+        -0.10533971521707305
+      ],
+      [
+        -0.07381921148674468,
+        -0.1003160421433674,
+        0.1255002298234235,
+        0.031068099587314792,
+        0.011286429103372722,
+        -0.42205381041134654,
+        0.08533518087392702,
+        -0.24853595728863123,
+        -0.10584489282621046,
+        0.09030542537216427,
+        1.0,
+        -0.010558833743212875,
+        -0.012359339838080298
+      ],
+      [
+        0.0077301947344692815,
+        0.03412161435159622,
+        -0.009254234854543365,
+        -0.1022549197820604,
+        -0.0044881721158604995,
+        -0.21241000931175436,
+        0.4004079784579554,
+        -1.4745309458457545e-05,
+        0.09951433829114348,
+        0.0357752370256949,
+        -0.010558833743212875,
+        1.0,
+        0.005777019670480672
+      ],
+      [
+        -0.3134982729556793,
+        -0.29337538479004244,
+        -0.25071117720572017,
+        -0.20697123823505903,
+        -0.18718605284536083,
+        -0.18232224748340453,
+        -0.17234653244006812,
+        0.14906710367009615,
+        0.12932583072677128,
+        -0.10533971521707305,
+        -0.012359339838080298,
+        0.005777019670480672,
+        1.0
+      ]
+    ]
+  },
+  "topFeatures": [
+    {
+      "feature": "V17",
+      "correlation": -0.313498,
+      "absoluteCorrelation": 0.313498,
+      "direction": "Lower in fraud",
+      "fraudMean": -6.463285,
+      "legitimateMean": 0.010963,
+      "fraudMedian": -5.157596,
+      "legitimateMedian": -0.065096,
+      "pValue": 0.0
+    },
+    {
+      "feature": "V14",
+      "correlation": -0.293375,
+      "absoluteCorrelation": 0.293375,
+      "direction": "Lower in fraud",
+      "fraudMean": -6.835946,
+      "legitimateMean": 0.011668,
+      "fraudMedian": -6.59055,
+      "legitimateMedian": 0.051486,
+      "pValue": 0.0
+    },
+    {
+      "feature": "V12",
+      "correlation": -0.250711,
+      "absoluteCorrelation": 0.250711,
+      "direction": "Lower in fraud",
+      "fraudMean": -6.103254,
+      "legitimateMean": 0.009476,
+      "fraudMedian": -5.437354,
+      "legitimateMedian": 0.140573,
+      "pValue": 0.0
+    },
+    {
+      "feature": "V10",
+      "correlation": -0.206971,
+      "absoluteCorrelation": 0.206971,
+      "direction": "Lower in fraud",
+      "fraudMean": -5.453274,
+      "legitimateMean": 0.007663,
+      "fraudMedian": -4.466284,
+      "legitimateMedian": -0.09212,
+      "pValue": 0.0
+    },
+    {
+      "feature": "V16",
+      "correlation": -0.187186,
+      "absoluteCorrelation": 0.187186,
+      "direction": "Lower in fraud",
+      "fraudMean": -4.000956,
+      "legitimateMean": 0.007845,
+      "fraudMedian": -3.302899,
+      "legitimateMedian": 0.0681,
+      "pValue": 0.0
+    },
+    {
+      "feature": "V3",
+      "correlation": -0.182322,
+      "absoluteCorrelation": 0.182322,
+      "direction": "Lower in fraud",
+      "fraudMean": -6.729599,
+      "legitimateMean": 0.012853,
+      "fraudMedian": -4.875397,
+      "legitimateMedian": 0.182247,
+      "pValue": 0.0
+    },
+    {
+      "feature": "V7",
+      "correlation": -0.172347,
+      "absoluteCorrelation": 0.172347,
+      "direction": "Lower in fraud",
+      "fraudMean": -5.175912,
+      "legitimateMean": 0.010447,
+      "fraudMedian": -2.902079,
+      "legitimateMedian": 0.041664,
+      "pValue": 0.0
+    },
+    {
+      "feature": "V11",
+      "correlation": 0.149067,
+      "absoluteCorrelation": 0.149067,
+      "direction": "Higher in fraud",
+      "fraudMean": 3.716347,
+      "legitimateMean": -0.006004,
+      "fraudMedian": 3.525726,
+      "legitimateMedian": -0.034446,
+      "pValue": 0.0
+    },
+    {
+      "feature": "V4",
+      "correlation": 0.129326,
+      "absoluteCorrelation": 0.129326,
+      "direction": "Higher in fraud",
+      "fraudMean": 4.472591,
+      "legitimateMean": -0.01044,
+      "fraudMedian": 4.100098,
+      "legitimateMedian": -0.0245,
+      "pValue": 0.0
+    },
+    {
+      "feature": "V18",
+      "correlation": -0.10534,
+      "absoluteCorrelation": 0.10534,
+      "direction": "Lower in fraud",
+      "fraudMean": -2.157071,
+      "legitimateMean": 0.00512,
+      "fraudMedian": -1.417917,
+      "legitimateMedian": -0.001436,
+      "pValue": 0.0
+    },
+    {
+      "feature": "V1",
+      "correlation": -0.094486,
+      "absoluteCorrelation": 0.094486,
+      "direction": "Lower in fraud",
+      "fraudMean": -4.49828,
+      "legitimateMean": 0.013439,
+      "fraudMedian": -2.271755,
+      "legitimateMedian": 0.022562,
+      "pValue": 0.0
+    },
+    {
+      "feature": "V9",
+      "correlation": -0.094021,
+      "absoluteCorrelation": 0.094021,
+      "direction": "Lower in fraud",
+      "fraudMean": -2.522124,
+      "legitimateMean": 0.002613,
+      "fraudMedian": -2.099049,
+      "legitimateMedian": -0.051368,
+      "pValue": 0.0
+    },
+    {
+      "feature": "V5",
+      "correlation": -0.087812,
+      "absoluteCorrelation": 0.087812,
+      "direction": "Lower in fraud",
+      "fraudMean": -2.957197,
+      "legitimateMean": 0.006769,
+      "fraudMedian": -1.372245,
+      "legitimateMedian": -0.052807,
+      "pValue": 0.0
+    },
+    {
+      "feature": "V2",
+      "correlation": 0.084624,
+      "absoluteCorrelation": 0.084624,
+      "direction": "Higher in fraud",
+      "fraudMean": 3.405965,
+      "legitimateMean": -0.009829,
+      "fraudMedian": 2.617105,
+      "legitimateMedian": 0.062561,
+      "pValue": 0.0
+    },
+    {
+      "feature": "V6",
+      "correlation": -0.043915,
+      "absoluteCorrelation": 0.043915,
+      "direction": "Lower in fraud",
+      "fraudMean": -1.432518,
+      "legitimateMean": 0.001251,
+      "fraudMedian": -1.420468,
+      "legitimateMedian": -0.274172,
+      "pValue": 3.970190659243107e-121
+    }
+  ],
+  "featureDistributions": [
+    {
+      "feature": "V17",
+      "bins": [
+        {
+          "start": -1.347199,
+          "end": -1.120165,
+          "transactions": 5140,
+          "fraud": 5,
+          "fraudRate": 0.097276
+        },
+        {
+          "start": -1.120165,
+          "end": -0.893132,
+          "transactions": 12527,
+          "fraud": 0,
+          "fraudRate": 0.0
+        },
+        {
+          "start": -0.893132,
+          "end": -0.666098,
+          "transactions": 23607,
+          "fraud": 5,
+          "fraudRate": 0.02118
+        },
+        {
+          "start": -0.666098,
+          "end": -0.439065,
+          "transactions": 34046,
+          "fraud": 2,
+          "fraudRate": 0.005874
+        },
+        {
+          "start": -0.439065,
+          "end": -0.212031,
+          "transactions": 39310,
+          "fraud": 5,
+          "fraudRate": 0.012719
+        },
+        {
+          "start": -0.212031,
+          "end": 0.015003,
+          "transactions": 38253,
+          "fraud": 9,
+          "fraudRate": 0.023528
+        },
+        {
+          "start": 0.015003,
+          "end": 0.242036,
+          "transactions": 35225,
+          "fraud": 8,
+          "fraudRate": 0.022711
+        },
+        {
+          "start": 0.242036,
+          "end": 0.46907,
+          "transactions": 30445,
+          "fraud": 8,
+          "fraudRate": 0.026277
+        },
+        {
+          "start": 0.46907,
+          "end": 0.696103,
+          "transactions": 20882,
+          "fraud": 11,
+          "fraudRate": 0.052677
+        },
+        {
+          "start": 0.696103,
+          "end": 0.923137,
+          "transactions": 13964,
+          "fraud": 12,
+          "fraudRate": 0.085935
+        },
+        {
+          "start": 0.923137,
+          "end": 1.150171,
+          "transactions": 9591,
+          "fraud": 3,
+          "fraudRate": 0.031279
+        },
+        {
+          "start": 1.150171,
+          "end": 1.377204,
+          "transactions": 6280,
+          "fraud": 4,
+          "fraudRate": 0.063694
+        },
+        {
+          "start": 1.377204,
+          "end": 1.604238,
+          "transactions": 3659,
+          "fraud": 8,
+          "fraudRate": 0.218639
+        },
+        {
+          "start": 1.604238,
+          "end": 1.831271,
+          "transactions": 2402,
+          "fraud": 9,
+          "fraudRate": 0.374688
+        },
+        {
+          "start": 1.831271,
+          "end": 2.058305,
+          "transactions": 1548,
+          "fraud": 2,
+          "fraudRate": 0.129199
+        },
+        {
+          "start": 2.058305,
+          "end": 2.285339,
+          "transactions": 1171,
+          "fraud": 3,
+          "fraudRate": 0.256191
+        }
+      ]
+    },
+    {
+      "feature": "V14",
+      "bins": [
+        {
+          "start": -2.78201,
+          "end": -2.473995,
+          "transactions": 1133,
+          "fraud": 2,
+          "fraudRate": 0.176523
+        },
+        {
+          "start": -2.473995,
+          "end": -2.165981,
+          "transactions": 1760,
+          "fraud": 7,
+          "fraudRate": 0.397727
+        },
+        {
+          "start": -2.165981,
+          "end": -1.857966,
+          "transactions": 2418,
+          "fraud": 6,
+          "fraudRate": 0.248139
+        },
+        {
+          "start": -1.857966,
+          "end": -1.549951,
+          "transactions": 3876,
+          "fraud": 7,
+          "fraudRate": 0.180599
+        },
+        {
+          "start": -1.549951,
+          "end": -1.241937,
+          "transactions": 7175,
+          "fraud": 5,
+          "fraudRate": 0.069686
+        },
+        {
+          "start": -1.241937,
+          "end": -0.933922,
+          "transactions": 12472,
+          "fraud": 9,
+          "fraudRate": 0.072162
+        },
+        {
+          "start": -0.933922,
+          "end": -0.625908,
+          "transactions": 19962,
+          "fraud": 10,
+          "fraudRate": 0.050095
+        },
+        {
+          "start": -0.625908,
+          "end": -0.317893,
+          "transactions": 32812,
+          "fraud": 7,
+          "fraudRate": 0.021334
+        },
+        {
+          "start": -0.317893,
+          "end": -0.009879,
+          "transactions": 47237,
+          "fraud": 3,
+          "fraudRate": 0.006351
+        },
+        {
+          "start": -0.009879,
+          "end": 0.298136,
+          "transactions": 52305,
+          "fraud": 9,
+          "fraudRate": 0.017207
+        },
+        {
+          "start": 0.298136,
+          "end": 0.606151,
+          "transactions": 42846,
+          "fraud": 3,
+          "fraudRate": 0.007002
+        },
+        {
+          "start": 0.606151,
+          "end": 0.914165,
+          "transactions": 25203,
+          "fraud": 3,
+          "fraudRate": 0.011903
+        },
+        {
+          "start": 0.914165,
+          "end": 1.22218,
+          "transactions": 12809,
+          "fraud": 5,
+          "fraudRate": 0.039035
+        },
+        {
+          "start": 1.22218,
+          "end": 1.530194,
+          "transactions": 7947,
+          "fraud": 3,
+          "fraudRate": 0.03775
+        },
+        {
+          "start": 1.530194,
+          "end": 1.838209,
+          "transactions": 5196,
+          "fraud": 1,
+          "fraudRate": 0.019246
+        },
+        {
+          "start": 1.838209,
+          "end": 2.146224,
+          "transactions": 2899,
+          "fraud": 0,
+          "fraudRate": 0.0
+        }
+      ]
+    },
+    {
+      "feature": "V12",
+      "bins": [
+        {
+          "start": -3.061171,
+          "end": -2.764092,
+          "transactions": 2040,
+          "fraud": 16,
+          "fraudRate": 0.784314
+        },
+        {
+          "start": -2.764092,
+          "end": -2.467012,
+          "transactions": 2852,
+          "fraud": 10,
+          "fraudRate": 0.350631
+        },
+        {
+          "start": -2.467012,
+          "end": -2.169933,
+          "transactions": 3736,
+          "fraud": 14,
+          "fraudRate": 0.374732
+        },
+        {
+          "start": -2.169933,
+          "end": -1.872854,
+          "transactions": 4019,
+          "fraud": 5,
+          "fraudRate": 0.124409
+        },
+        {
+          "start": -1.872854,
+          "end": -1.575775,
+          "transactions": 4200,
+          "fraud": 1,
+          "fraudRate": 0.02381
+        },
+        {
+          "start": -1.575775,
+          "end": -1.278695,
+          "transactions": 5507,
+          "fraud": 4,
+          "fraudRate": 0.072635
+        },
+        {
+          "start": -1.278695,
+          "end": -0.981616,
+          "transactions": 8719,
+          "fraud": 1,
+          "fraudRate": 0.011469
+        },
+        {
+          "start": -0.981616,
+          "end": -0.684537,
+          "transactions": 14969,
+          "fraud": 16,
+          "fraudRate": 0.106888
+        },
+        {
+          "start": -0.684537,
+          "end": -0.387457,
+          "transactions": 23880,
+          "fraud": 18,
+          "fraudRate": 0.075377
+        },
+        {
+          "start": -0.387457,
+          "end": -0.090378,
+          "transactions": 35291,
+          "fraud": 13,
+          "fraudRate": 0.036837
+        },
+        {
+          "start": -0.090378,
+          "end": 0.206701,
+          "transactions": 44004,
+          "fraud": 12,
+          "fraudRate": 0.02727
+        },
+        {
+          "start": 0.206701,
+          "end": 0.50378,
+          "transactions": 44944,
+          "fraud": 7,
+          "fraudRate": 0.015575
+        },
+        {
+          "start": 0.50378,
+          "end": 0.80086,
+          "transactions": 37983,
+          "fraud": 3,
+          "fraudRate": 0.007898
+        },
+        {
+          "start": 0.80086,
+          "end": 1.097939,
+          "transactions": 26382,
+          "fraud": 6,
+          "fraudRate": 0.022743
+        },
+        {
+          "start": 1.097939,
+          "end": 1.395018,
+          "transactions": 13958,
+          "fraud": 2,
+          "fraudRate": 0.014329
+        },
+        {
+          "start": 1.395018,
+          "end": 1.692097,
+          "transactions": 5566,
+          "fraud": 0,
+          "fraudRate": 0.0
+        }
+      ]
+    },
+    {
+      "feature": "V10",
+      "bins": [
+        {
+          "start": -2.091204,
+          "end": -1.761075,
+          "transactions": 2817,
+          "fraud": 11,
+          "fraudRate": 0.390486
+        },
+        {
+          "start": -1.761075,
+          "end": -1.430947,
+          "transactions": 5895,
+          "fraud": 8,
+          "fraudRate": 0.135708
+        },
+        {
+          "start": -1.430947,
+          "end": -1.100819,
+          "transactions": 12505,
+          "fraud": 4,
+          "fraudRate": 0.031987
+        },
+        {
+          "start": -1.100819,
+          "end": -0.770691,
+          "transactions": 23348,
+          "fraud": 12,
+          "fraudRate": 0.051396
+        },
+        {
+          "start": -0.770691,
+          "end": -0.440563,
+          "transactions": 35704,
+          "fraud": 7,
+          "fraudRate": 0.019606
+        },
+        {
+          "start": -0.440563,
+          "end": -0.110435,
+          "transactions": 55661,
+          "fraud": 15,
+          "fraudRate": 0.026949
+        },
+        {
+          "start": -0.110435,
+          "end": 0.219693,
+          "transactions": 53993,
+          "fraud": 10,
+          "fraudRate": 0.018521
+        },
+        {
+          "start": 0.219693,
+          "end": 0.549821,
+          "transactions": 26848,
+          "fraud": 14,
+          "fraudRate": 0.052145
+        },
+        {
+          "start": 0.549821,
+          "end": 0.87995,
+          "transactions": 25252,
+          "fraud": 2,
+          "fraudRate": 0.00792
+        },
+        {
+          "start": 0.87995,
+          "end": 1.210078,
+          "transactions": 13099,
+          "fraud": 7,
+          "fraudRate": 0.053439
+        },
+        {
+          "start": 1.210078,
+          "end": 1.540206,
+          "transactions": 11318,
+          "fraud": 2,
+          "fraudRate": 0.017671
+        },
+        {
+          "start": 1.540206,
+          "end": 1.870334,
+          "transactions": 8025,
+          "fraud": 3,
+          "fraudRate": 0.037383
+        },
+        {
+          "start": 1.870334,
+          "end": 2.200462,
+          "transactions": 1467,
+          "fraud": 1,
+          "fraudRate": 0.068166
+        },
+        {
+          "start": 2.200462,
+          "end": 2.53059,
+          "transactions": 950,
+          "fraud": 0,
+          "fraudRate": 0.0
+        },
+        {
+          "start": 2.53059,
+          "end": 2.860718,
+          "transactions": 666,
+          "fraud": 1,
+          "fraudRate": 0.15015
+        },
+        {
+          "start": 2.860718,
+          "end": 3.190847,
+          "transactions": 502,
+          "fraud": 0,
+          "fraudRate": 0.0
+        }
+      ]
+    }
+  ],
+  "statisticalTests": [
+    {
+      "feature": "Amount",
+      "test": "Mann–Whitney U (two-sided)",
+      "statistic": 59517129.5,
+      "pValue": 2.68609023836721e-05,
+      "fraudSampleSize": 473,
+      "legitimateSampleSize": 283253,
+      "interpretation": "The class distributions differ statistically; effect size and operational relevance still require inspection."
+    },
+    {
+      "feature": "V17",
+      "test": "Mann–Whitney U (two-sided)",
+      "statistic": 26732456.0,
+      "pValue": 2.854261096387558e-113,
+      "fraudSampleSize": 473,
+      "legitimateSampleSize": 283253,
+      "interpretation": "The class distributions differ statistically; effect size and operational relevance still require inspection."
+    },
+    {
+      "feature": "V14",
+      "test": "Mann–Whitney U (two-sided)",
+      "statistic": 7082225.0,
+      "pValue": 2.304859049719335e-248,
+      "fraudSampleSize": 473,
+      "legitimateSampleSize": 283253,
+      "interpretation": "The class distributions differ statistically; effect size and operational relevance still require inspection."
+    },
+    {
+      "feature": "V12",
+      "test": "Mann–Whitney U (two-sided)",
+      "statistic": 8781437.0,
+      "pValue": 1.358343782132312e-234,
+      "fraudSampleSize": 473,
+      "legitimateSampleSize": 283253,
+      "interpretation": "The class distributions differ statistically; effect size and operational relevance still require inspection."
+    },
+    {
+      "feature": "V10",
+      "test": "Mann–Whitney U (two-sided)",
+      "statistic": 11980128.0,
+      "pValue": 9.598036358821476e-210,
+      "fraudSampleSize": 473,
+      "legitimateSampleSize": 283253,
+      "interpretation": "The class distributions differ statistically; effect size and operational relevance still require inspection."
+    },
+    {
+      "feature": "V16",
+      "test": "Mann–Whitney U (two-sided)",
+      "statistic": 21244264.0,
+      "pValue": 1.1105055547481082e-145,
+      "fraudSampleSize": 473,
+      "legitimateSampleSize": 283253,
+      "interpretation": "The class distributions differ statistically; effect size and operational relevance still require inspection."
+    }
+  ],
+  "amountOutliers": {
+    "method": "Tukey 1.5 × IQR on Amount",
+    "lowerFence": -102.265,
+    "upperFence": 185.375,
+    "count": 31685,
+    "percentage": 11.167464,
+    "fraudCount": 87,
+    "legitimateCount": 31598,
+    "policy": "Explored only; outliers were retained because unusual values can be genuine and can carry fraud signal."
+  },
+  "split": {
+    "strategy": "Stratified random split; fixed seed 42",
+    "developmentFitRows": 170235,
+    "validationRows": 56745,
+    "testRows": 56746,
+    "developmentFitFraud": 284,
+    "validationFraud": 94,
+    "testFraud": 95,
+    "note": "All model comparisons use the same held-out test records. Transformations and thresholds are fitted/selected without test labels."
+  }
+}
